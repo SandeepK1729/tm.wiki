@@ -5,7 +5,7 @@ To run the Transaction Manager application locally, follow these steps:
 1. Clone the repository:
 
    ```shell
-   $ git clone https://github.com/your-username/transaction-manager.git
+   $ git clone https://github.com/SandeepK1729/tm.git
    $ cd transaction-manager
    ```
 
